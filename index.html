@@ -78,20 +78,18 @@
     <section id="profile">
       <h2>Profile</h2>
       <p>
-      I’m a Data Science and ML practitioner with 5+ years of experience in 
-      helping clients build and manage data-driven products. 
-      My background sits at the intersection of data science and technical product 
-      management, partnering with cross functional teams and stakeholders to
-      deliver customer data products at scale. 
+      I’m a <strong>Data Scientist and Machine Learning Researcher with 5+ years of experience </strong>
+      in helping clients uncover market insights to drive strategic business decisions.
+      I’m currently pursuing an <strong>M.S. in Data Science at the Center for Data Science, 
+      Courant Institute, New York University</strong>.
       </p>
       
       <p>
-      As an <strong>M.S. candidate at the Center for Data Science, Courant Institute, 
-      New York University</strong>, I’m currently building deeper expertise in 
-      <strong>probabilistic modelling, statistical inference, and modern machine learning</strong>. 
-      I’m particularly interested in using these tools to understand 
-      sophisticated, evolving systems, with a focus on <strong>financial time-series</strong>  
-      and <strong>natural language processing</strong>.
+      My research interests include <strong>financial time-series modelling and natural language processing</strong>. 
+      I’m particularly interested in using <strong>probabilistic modelling and statistical inference</strong> to understand 
+      how shifts in the economy influence asset prices and the risks associated with this. 
+      In NLP, my focus is on <strong>LLM post-training using a blend of supervised fine tuning and 
+      reinforcement learning</strong> to develop and evaluate models that can better understand complex financial data.
       </p>
 
       <p>
@@ -110,7 +108,7 @@
       <ul class="experience-list">
         <li><strong>Capstone Research Analyst (Time Series Forecasting) — Bloomberg X NYU</strong> | Sep 2026 – Present</li>
         <li><strong>Teaching Assistant for Linear Algebra and Optimization — NYU</strong> | Mar 2026 - Present</li>
-        <li>Data &amp; Analytics Consultant, Financial Services — Accenture, London | 2022–2025</li>
+        <li><strong>Data &amp; Analytics Consultant, Financial Services — Accenture, London</strong> | 2022–2025</li>
         <li>Data Analyst &amp; Contributor — Vogue Business, London | 2022–2024</li>
         <li>Research Analyst — Kantar, Dubai | 2021</li>
       </ul>
@@ -128,18 +126,40 @@
       the app and FastAPI model-serving layer with Docker and Docker Compose for reproducible, 
       multi-service deployment.</p>
 
-      <h3><a href="https://rutuja-jadhav-github.github.io/rec-sys/" target="_blank" rel="noopener noreferrer">ALS Recommender System for MovieLens with PySpark ↗</a></h3>
-      <p>Spark-based movie recommender system comparing popularity baselines, item/user collaborative filtering, 
-      and ALS matrix factorization (explicit and implicit).</p>
+      <h3><a href="https://github.com/rutuja-jadhav-github/Forecasting-US-Treasury-Yields-using-Nelsen-Siegel-Kalman-Filter" target="_blank" rel="noopener noreferrer">Forecasting US Treasury Yields with a Nelson-Siegel Kalman Filter: Do Macro Variables Help? ↗</a> | <a href="https://rutuja-jadhav-github.github.io/Forecasting-US-Treasury-Yields-using-Nelsen-Siegel-Kalman-Filter/Dec10_Group16_Bluebell_Poster.pdf" target="_blank" rel="noopener noreferrer">Poster ↗</a></h3>
+      <p>Nelson-Siegel and Kalman filter model of the US Treasury yield curve (336 monthly curves, 60 maturities), 
+      with capacity utilization, the fed funds rate and inflation as external inputs to the factors. Compared models with 
+      and without macro using maximum likelihood (in sample) and a 201-month walk-forward test (out of sample): 
+      macro significantly improves the fit but not the forecasts.</p>
+
+      <h3><a href="https://rutuja-jadhav-github.github.io/NLP_Post_Training_Projects/Qwen_DPO_FinQA/rdj2033_Rutuja_NLP_Final_Fall2026.pdf" target="_blank" rel="noopener noreferrer">Can DPO Improve Numerical Reasoning over SFT? Learning from a Model's Own Right and Wrong Answers in Financial QA ↗</a> | <a href="https://github.com/rutuja-jadhav-github/NLP_Post_Training_Projects/tree/main/Qwen_DPO_FinQA" target="_blank" rel="noopener noreferrer">Repo ↗</a></h3>
+      <p>Fine-tuned Qwen3-0.6B on FinQA with supervised fine-tuning, then Direct Preference Optimization (DPO) 
+      on preference pairs built from the model's own correct and incorrect sampled programs, with no human labels. 
+      Compared DPO on seen vs. unseen training questions using program and execution accuracy, exact McNemar tests, 
+      training dynamics and KL drift from the SFT model.</p>
+
+      <h3><a href="https://github.com/rutuja-jadhav-github/NLP_Post_Training_Projects/tree/main" target="_blank" rel="noopener noreferrer">Fine-Tuning Transformers: BERT for Typo-Robust Sentiment Analysis and T5 for Text-to-SQL ↗</a></h3>
+      <p>Fine-tuned BERT for movie-review sentiment classification, testing robustness to QWERTY-keyboard typos 
+      introduced as data augmentation, and fine-tuned T5 to translate English questions into executable SQL queries.</p>
+
+      <h3><a href="https://github.com/rutuja-jadhav-github/jepa-fall26-eigen-floor" target="_blank" rel="noopener noreferrer">Preventing Representation Collapse in JEPA with an Eigenvalue-Floor Regulariser ↗</a> | <a href="https://www.youtube.com/watch?v=akYMLoMazFk" target="_blank" rel="noopener noreferrer">Video ↗</a></h3>
+      <p>Designed an anti-collapse criterion that floors every eigenvalue of the embedding covariance, 
+      and benchmarked it against VICReg, SIGReg and no regularisation on a self-supervised JEPA trained on active-matter 
+      fluid simulations. Evaluated frozen encoders with linear and kNN probes of the fluid's physical parameters, 
+      and collapse diagnostics on the final embeddings.</p>
 
       <h3><a href="https://rutuja-jadhav-github.github.io/Beyond-Markowitz-Optimisation-RF-GBM/" target="_blank" rel="noopener noreferrer">Beyond Markowitz: Portfolio Optmization with Random Forests and Light GBM ↗</a></h3>
       <p>End-to-end, walk-forward pipeline feeding ML (Random Forest, LightGBM) vs. historical-mean 
       return forecasts into four portfolio optimizers — Equal-Weight, Penalised & Regularised Mean-Variance (Markowitz), 
       and Drawdown-Penalised — across 50 S&P 500 stocks.</p>
 
+      <h3><a href="https://rutuja-jadhav-github.github.io/rec-sys/" target="_blank" rel="noopener noreferrer">ALS Recommender System for MovieLens with PySpark ↗</a></h3>
+      <p>Spark-based movie recommender system comparing popularity baselines, item/user collaborative filtering, 
+      and ALS matrix factorization (explicit and implicit).</p>
+
       <h3><a href="https://rutuja-jadhav-github.github.io/rate-my-professor-regression-regularisation-analysis-nyu-cds/notebooks/RateMyProf_Analysis.html" target="_blank" rel="noopener noreferrer">Statistical Analysis of Ratings data with Regression and Regularisation ↗</a></h3>
       <p>Statistical analysis of professor ratings using Bayesian shrinkage, non-parametric testing, 
-        bootstrapping, and Lasso regression—with a focus on rigorous inference under messy and sparse data.</p>
+      bootstrapping, and Lasso regression—with a focus on rigorous inference under messy and sparse data.</p>
 
     </section>
 
